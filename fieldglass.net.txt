@@ -1,0 +1,400 @@
+Target: www.fieldglass.net:443
+TLS validation: system trust store
+
+TLS HANDSHAKE
+  Protocol: Tls13
+  Negotiated cipher suite: TLS_AES_128_GCM_SHA256
+  Remote certificate validation: None
+
+CHAIN
+  [0] CN=*.fieldglass.net
+  [1] CN=YR2, O=Let's Encrypt, C=US
+  [2] CN=Root YR, O=ISRG, C=US
+  [3] CN=ISRG Root X1, O=Internet Security Research Group, C=US
+
+X509 CERTIFICATE [0]
+  .NET/X509 Metadata
+    Subject: CN=*.fieldglass.net
+    Issuer: CN=YR2, O=Let's Encrypt, C=US
+    Serial number (hex): 050EEF6269B8CE82E17C464A988B712828A1
+    Thumbprint SHA-1: 0C3DEAFA50C3D114057A829CC8FEA139722E8D41
+    Thumbprint SHA-256: D5806B35ED408F81B11C768A2C5E696C8BF5755EC11C76238EA22E21D265470F
+    Not before (UTC): 2026-11-12T07:34:02.0000000Z
+    Not after (UTC): 2027-02-10T07:34:01.0000000Z
+    Version: 3
+    Signature algorithm: sha256RSA (1.2.840.113549.1.1.11)
+    Public key algorithm: RSA (1.2.840.113549.1.1.1)
+    Public key size: 3072 bits
+    Friendly name: 
+    Has private key: False
+    Archived: False
+    Raw length: 1408 bytes
+  Bouncy Castle/X509 Metadata
+    Bouncy Castle issuer: C=US,O=Let's Encrypt,CN=YR2
+    Bouncy Castle subject: CN=*.fieldglass.net
+    Bouncy Castle serial: 0x50EEF6269B8CE82E17C464A988B712828A1
+    Bouncy Castle not before: 2026-11-12T07:34:02.0000000Z
+    Bouncy Castle not after: 2027-02-10T07:34:01.0000000Z
+    Bouncy Castle signature algorithm: SHA-256withRSA
+    Bouncy Castle signature OID: 1.2.840.113549.1.1.11
+    Bouncy Castle public key: RsaKeyParameters
+  Subject alternative name extensions
+    OID: 2.5.29.17
+    Critical: False
+    ASN.1 format: DNS Name=*.fieldglass.net
+
+  Key usages
+    KeyEncipherment, DigitalSignature
+  Enhanced key usages
+    Server Authentication (1.3.6.1.5.5.7.3.1)
+  Extensions
+    OID: 2.5.29.15
+      Name: Key Usage
+      Critical: True
+      DER length: 4 bytes
+      DER hex: 030205A0
+    OID: 2.5.29.37
+      Name: Enhanced Key Usage
+      Critical: False
+      DER length: 12 bytes
+      DER hex: 300A06082B06010505070301
+    OID: 2.5.29.19
+      Name: Basic Constraints
+      Critical: True
+      DER length: 2 bytes
+      DER hex: 3000
+    OID: 2.5.29.14
+      Name: Subject Key Identifier
+      Critical: False
+      DER length: 22 bytes
+      DER hex: 041408D9F771EF9758E21C2258CCA5D16D325D41BA4F
+    OID: 2.5.29.35
+      Name: Authority Key Identifier
+      Critical: False
+      DER length: 24 bytes
+      DER hex: 3016801440152D2679ED32209EDF9A721DD6321F810C810C
+    OID: 1.3.6.1.5.5.7.1.1
+      Name: Authority Information Access
+      Critical: False
+      DER length: 39 bytes
+      DER hex: 3025302306082B060105050730028617687474703A2F2F7972322E692E6C656E63722E6F72672F
+    OID: 2.5.29.17
+      Name: Subject Alternative Name
+      Critical: False
+      DER length: 20 bytes
+      DER hex: 301282102A2E6669656C64676C6173732E6E6574
+    OID: 2.5.29.32
+      Name: Certificate Policies
+      Critical: False
+      DER length: 12 bytes
+      DER hex: 300A3008060667810C010201
+    OID: 2.5.29.31
+      Name: CRL Distribution Points
+      Critical: False
+      DER length: 39 bytes
+      DER hex: 30253023A021A01F861D687474703A2F2F7972322E632E6C656E63722E6F72672F33342E63726C
+    OID: 1.3.6.1.4.1.11129.2.4.2
+      Name: SCT List
+      Critical: False
+      DER length: 255 bytes
+      DER hex: 0481FC00FA00770044C2BD0CE9140E64A5C94A01930A5AA1BB35970E00EE111689682A1C44D7B566000001A1CEE31A7E0000040300483046022100EAD650C3B203FE45FA9ECCE261393E5F39B33B7502AFCB280D5A068FF840541D022100B4F85EE15E3720206AD2D5955A721BC29C7A695D059CAF1E8066ACF3A5FE6B61007F00A2810018734E176E1D47E09540F381BA546697CD63A84350716EB8094EDAF10D000001A1CEE31E1B00080000050042725CB0040300483046022100EEC19F264A887183A40BD64C02F9128EBB3AC29A978BD9E59DF548AC11F4504D022100CE5E60F98434880538BCA42D72EF39AB7D7F542843E7126799B6B2409BD73B1A
+  DER certificate (Base64)
+    MIIFfDCCBGSgAwIBAgISBQ7vYmm4zoLhfEZKmItxKCihMA0GCSqGSIb3DQEBCwUAMDMxCzAJBgNV
+    BAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZUjIwHhcNMjYxMTEyMDcz
+    NDAyWhcNMjcwMjEwMDczNDAxWjAbMRkwFwYDVQQDDBAqLmZpZWxkZ2xhc3MubmV0MIIBojANBgkq
+    hkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAu4xpBAnX6od6R5LQTRsQYXBeTTopaZU0K4BnerMsmdfw
+    /yz5jfAuP//Hx6+LG0iYZNZswJw1TVINl64aMj53V64p8zORdbAILlBAYkpEnqoskZ5nDfQ1AIyk
+    h+KE7vM1qNeDXNabk3mw4H5IwwYFnpajl1E+SVxDwnKkntcH4Uw5JAv/3niEkmTKuyWeW2m88iO1
+    eZcq6OiW9ExFw+6ZMKQCvQuDY0ELWlmhTnJwoRnycZgJIuOls2gR7GuPyxgwL7C9ExjCWWC5e7gt
+    u/iefJFbqmcWYIEbJuZ/zv1MP3JnwX+tK9xcSNKeFeZUpqbiW8+v2FRmWQhcPPo9gDF9c7JT4jVt
+    S+GM6MvXpeH7MPW2natvmPIJLYxUB6eLuI8ln21HrjeurvIwCDUl0/UcWzfo5esU9U5/NZXjPSUv
+    nlpcWTrHBcuG+PflX0/YV4H8E3l5s9i1lSM2wsLYbCmLi0dsrMvgpYfAmKj8Fa/1mmcUP/bbSxvH
+    RH8NZfaaDiupAgMBAAGjggIgMIICHDAOBgNVHQ8BAf8EBAMCBaAwEwYDVR0lBAwwCgYIKwYBBQUH
+    AwEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUCNn3ce+XWOIcIljMpdFtMl1Buk8wHwYDVR0jBBgw
+    FoAUQBUtJnntMiCe35pyHdYyH4EMgQwwMwYIKwYBBQUHAQEEJzAlMCMGCCsGAQUFBzAChhdodHRw
+    Oi8veXIyLmkubGVuY3Iub3JnLzAbBgNVHREEFDASghAqLmZpZWxkZ2xhc3MubmV0MBMGA1UdIAQM
+    MAowCAYGZ4EMAQIBMC4GA1UdHwQnMCUwI6AhoB+GHWh0dHA6Ly95cjIuYy5sZW5jci5vcmcvMzQu
+    Y3JsMIIBDgYKKwYBBAHWeQIEAgSB/wSB/AD6AHcARMK9DOkUDmSlyUoBkwpaobs1lw4A7hEWiWgq
+    HETXtWYAAAGhzuMafgAABAMASDBGAiEA6tZQw7ID/kX6nsziYTk+XzmzO3UCr8soDVoGj/hAVB0C
+    IQC0+F7hXjcgIGrS1ZVachvCnHppXQWcrx6AZqzzpf5rYQB/AKKBABhzThduHUfglUDzgbpUZpfN
+    Y6hDUHFuuAlO2vENAAABoc7jHhsACAAABQBCclywBAMASDBGAiEA7sGfJkqIcYOkC9ZMAvkSjrs6
+    wpqXi9nlnfVIrBH0UE0CIQDOXmD5hDSIBTi8pC1y7zmrfX9UKEPnEmeZtrJAm9c7GjANBgkqhkiG
+    9w0BAQsFAAOCAQEAeEidmZZmtquhQMTatSCDWSgVXe2AyaSYXXPRTI58dwMs7Gsu6EdVSTdInqHn
+    ZpGiV87ckLYGNdc4QiDuG+YEnnfKtx+nRLJNT7eIOLY9Bkb3cTs6K1NRUV1CyXKmK6Dl65QOfOHn
+    acG3XojbFYCwKReTbuLJJ+BRCeaaSHE/t+6a+/P0HbDVh10PMt/+BytBXx+kUv6VuG95nJnBfdYs
+    JB1dyzv5KhrUtQK0ReyU3ITScM7uYj/5ay1ur6MgyWKBdrG8SOcIj0nJoFalNdIelHXEoDxiIJvT
+    zVUhK+jrJEiVC7mSnZQZ/VNTyTywPcA71sN+U60y8LvzvofxQ5TvIA==
+
+X509 CERTIFICATE [1]
+  .NET/X509 Metadata
+    Subject: CN=YR2, O=Let's Encrypt, C=US
+    Issuer: CN=Root YR, O=ISRG, C=US
+    Serial number (hex): 4EBD24947E24D394802D84A52FD5B319
+    Thumbprint SHA-1: 2D74D6DFD96EEA55AD7BAAFA0D3C6552B2DADC37
+    Thumbprint SHA-256: 238B85A0099C65B970477D5724F1A1D475CE5058CFFE4EFA8733899BDB863C47
+    Not before (UTC): 2025-09-03T00:00:00.0000000Z
+    Not after (UTC): 2028-09-02T23:59:59.0000000Z
+    Version: 3
+    Signature algorithm: sha256RSA (1.2.840.113549.1.1.11)
+    Public key algorithm: RSA (1.2.840.113549.1.1.1)
+    Public key size: 2048 bits
+    Friendly name: 
+    Has private key: False
+    Archived: False
+    Raw length: 1246 bytes
+  Bouncy Castle/X509 Metadata
+    Bouncy Castle issuer: C=US,O=ISRG,CN=Root YR
+    Bouncy Castle subject: C=US,O=Let's Encrypt,CN=YR2
+    Bouncy Castle serial: 0x4EBD24947E24D394802D84A52FD5B319
+    Bouncy Castle not before: 2025-09-03T00:00:00.0000000Z
+    Bouncy Castle not after: 2028-09-02T23:59:59.0000000Z
+    Bouncy Castle signature algorithm: SHA-256withRSA
+    Bouncy Castle signature OID: 1.2.840.113549.1.1.11
+    Bouncy Castle public key: RsaKeyParameters
+  Subject alternative name extensions
+    (none)
+  Key usages
+    CrlSign, KeyCertSign, DigitalSignature
+  Enhanced key usages
+    Server Authentication (1.3.6.1.5.5.7.3.1)
+  Extensions
+    OID: 2.5.29.15
+      Name: Key Usage
+      Critical: True
+      DER length: 4 bytes
+      DER hex: 03020186
+    OID: 2.5.29.37
+      Name: Enhanced Key Usage
+      Critical: False
+      DER length: 12 bytes
+      DER hex: 300A06082B06010505070301
+    OID: 2.5.29.19
+      Name: Basic Constraints
+      Critical: True
+      DER length: 8 bytes
+      DER hex: 30060101FF020100
+    OID: 2.5.29.14
+      Name: Subject Key Identifier
+      Critical: False
+      DER length: 22 bytes
+      DER hex: 041440152D2679ED32209EDF9A721DD6321F810C810C
+    OID: 2.5.29.35
+      Name: Authority Key Identifier
+      Critical: False
+      DER length: 24 bytes
+      DER hex: 30168014DEE75B60D0226D40287D3F0D01FEA4B552B45194
+    OID: 1.3.6.1.5.5.7.1.1
+      Name: Authority Information Access
+      Critical: False
+      DER length: 38 bytes
+      DER hex: 3024302206082B060105050730028616687474703A2F2F79722E692E6C656E63722E6F72672F
+    OID: 2.5.29.32
+      Name: Certificate Policies
+      Critical: False
+      DER length: 12 bytes
+      DER hex: 300A3008060667810C010201
+    OID: 2.5.29.31
+      Name: CRL Distribution Points
+      Critical: False
+      DER length: 32 bytes
+      DER hex: 301E301CA01AA0188616687474703A2F2F79722E632E6C656E63722E6F72672F
+  DER certificate (Base64)
+    MIIE2jCCAsKgAwIBAgIQTr0klH4k05SALYSlL9WzGTANBgkqhkiG9w0BAQsFADAuMQswCQYDVQQG
+    EwJVUzENMAsGA1UEChMESVNSRzEQMA4GA1UEAxMHUm9vdCBZUjAeFw0yNTA5MDMwMDAwMDBaFw0y
+    ODA5MDIyMzU5NTlaMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYD
+    VQQDEwNZUjIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDZ0LxwBppqh84luqMerV/e
+    eL/fXQ7mLQQv1LnpWKZbyvGpx6wh6AfnslAnF6ewTkcHA+gSOoBvm3Dfm06AuGiF+KRut4fAcowq
+    nAQQCW98+QPP/eOv/wug7Iyk4NkOxf2I6g2f55T6nJoOTLFcukeRq80JGQEYan+dPFr9OGUgQK2h
+    GKgNkW87pappsOAuUJcroYhRt5uUis4qaZireiseu32gzDJNBAiKtsvd6HX4v25bpkRNcS/B/Gtc
+    9kVbUpD+2PLPxdei3Tim55k4tfAEXwD2qyiPTxrTNq6lN+AMr5g2c1dNqkOTwjxeV6L5lpP1rGiY
+    vLnRaPlOqyZRPW+5AgMBAAGjge4wgeswDgYDVR0PAQH/BAQDAgGGMBMGA1UdJQQMMAoGCCsGAQUF
+    BwMBMBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFEAVLSZ57TIgnt+ach3WMh+BDIEMMB8G
+    A1UdIwQYMBaAFN7nW2DQIm1AKH0/DQH+pLVStFGUMDIGCCsGAQUFBwEBBCYwJDAiBggrBgEFBQcw
+    AoYWaHR0cDovL3lyLmkubGVuY3Iub3JnLzATBgNVHSAEDDAKMAgGBmeBDAECATAnBgNVHR8EIDAe
+    MBygGqAYhhZodHRwOi8veXIuYy5sZW5jci5vcmcvMA0GCSqGSIb3DQEBCwUAA4ICAQB0ZUQWZ9/Y
+    n9COEpo+JfecMnB0h0vwDm/M66IqXqw3LoaLmx9lZvRTeDIS67PUeI3yCA2W6PKRD0/FE/G57lOm
+    S+Xy5AaaL00ICGOqjNcCaMWW8o8nevHOd4i4lqgtznE/28QwlcdJyF8yBiWHpnyjhEpmNWJURgOC
+    Og2xpwRMBCsjMScqYPtOhBeuYQvSwAEeTML2Ukh6uGuX4E14q65Ja8cdjF5bAldnP1eE4FBaAwsZ
+    G2fOqqrKV03Y85Nw2btedP1AtliQuJZs/Jo/gXxXdc7LrH3McgnpnbTiAncX7yEShP6kzQejllqM
+    CIt52HOjxDGWafS7Xw+DKwqmH+Eqy8dcbOuag/1AYlQoKNVK3F5qHh6tEDiMqQcLIibGKteE6iHo
+    4A/bIScbzrhXUYuism42ZYzmc48FMVIH3qy4L84ETdAH2gtxw0PAhvRVXp8HP7wfngpzsN/8xOTp
+    eRSbM4+Qbc56G6+Bifmv6sk1ieQbNA3wJdl4DDUuQSV8hBgx6zoI1ZSGORprDFux7c6rhc77QZMS
+    RrEgomBeklervEve86ylWmZ3WWHV6RLMi8xNvjd71r4EPIGgY7BZU/VPBkq+uA7Gb6mbJnFgV43u
+    h3xyLRFgxIAphIukwTGSMZZR+AI+Qnp0BYTWovHXozOf3H8r6hozEoT02JHn0AeTfA==
+
+X509 CERTIFICATE [2]
+  .NET/X509 Metadata
+    Subject: CN=Root YR, O=ISRG, C=US
+    Issuer: CN=ISRG Root X1, O=Internet Security Research Group, C=US
+    Serial number (hex): 00F24B6D17F9D9AD7CB1C9FEA78782699F
+    Thumbprint SHA-1: AB9D0263244DD0326EB67015705A667E79CFE998
+    Thumbprint SHA-256: 072639D0B140D5BFFAE16AD9C3F6CC6086040621F51EE61A6D46A8915C07CF76
+    Not before (UTC): 2026-05-13T00:00:00.0000000Z
+    Not after (UTC): 2032-09-02T23:59:59.0000000Z
+    Version: 3
+    Signature algorithm: sha256RSA (1.2.840.113549.1.1.11)
+    Public key algorithm: RSA (1.2.840.113549.1.1.1)
+    Public key size: 4096 bits
+    Friendly name: 
+    Has private key: False
+    Archived: False
+    Raw length: 1528 bytes
+  Bouncy Castle/X509 Metadata
+    Bouncy Castle issuer: C=US,O=Internet Security Research Group,CN=ISRG Root X1
+    Bouncy Castle subject: C=US,O=ISRG,CN=Root YR
+    Bouncy Castle serial: 0xF24B6D17F9D9AD7CB1C9FEA78782699F
+    Bouncy Castle not before: 2026-05-13T00:00:00.0000000Z
+    Bouncy Castle not after: 2032-09-02T23:59:59.0000000Z
+    Bouncy Castle signature algorithm: SHA-256withRSA
+    Bouncy Castle signature OID: 1.2.840.113549.1.1.11
+    Bouncy Castle public key: RsaKeyParameters
+  Subject alternative name extensions
+    (none)
+  Key usages
+    CrlSign, KeyCertSign
+  Enhanced key usages
+    Server Authentication (1.3.6.1.5.5.7.3.1)
+  Extensions
+    OID: 2.5.29.15
+      Name: Key Usage
+      Critical: True
+      DER length: 4 bytes
+      DER hex: 03020106
+    OID: 2.5.29.37
+      Name: Enhanced Key Usage
+      Critical: False
+      DER length: 12 bytes
+      DER hex: 300A06082B06010505070301
+    OID: 2.5.29.19
+      Name: Basic Constraints
+      Critical: True
+      DER length: 5 bytes
+      DER hex: 30030101FF
+    OID: 2.5.29.14
+      Name: Subject Key Identifier
+      Critical: False
+      DER length: 22 bytes
+      DER hex: 0414DEE75B60D0226D40287D3F0D01FEA4B552B45194
+    OID: 2.5.29.35
+      Name: Authority Key Identifier
+      Critical: False
+      DER length: 24 bytes
+      DER hex: 3016801479B459E67BB6E5E40173800888C81A58F6E99B6E
+    OID: 1.3.6.1.5.5.7.1.1
+      Name: Authority Information Access
+      Critical: False
+      DER length: 38 bytes
+      DER hex: 3024302206082B060105050730028616687474703A2F2F78312E692E6C656E63722E6F72672F
+    OID: 2.5.29.32
+      Name: Certificate Policies
+      Critical: False
+      DER length: 12 bytes
+      DER hex: 300A3008060667810C010201
+    OID: 2.5.29.31
+      Name: CRL Distribution Points
+      Critical: False
+      DER length: 32 bytes
+      DER hex: 301E301CA01AA0188616687474703A2F2F78312E632E6C656E63722E6F72672F
+  DER certificate (Base64)
+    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
+
+X509 CERTIFICATE [3]
+  .NET/X509 Metadata
+    Subject: CN=ISRG Root X1, O=Internet Security Research Group, C=US
+    Issuer: CN=ISRG Root X1, O=Internet Security Research Group, C=US
+    Serial number (hex): 008210CFB0D240E3594463E0BB63828B00
+    Thumbprint SHA-1: CABD2A79A1076A31F21D253635CB039D4329A5E8
+    Thumbprint SHA-256: 96BCEC06264976F37460779ACF28C5A7CFE8A3C0AAE11A8FFCEE05C0BDDF08C6
+    Not before (UTC): 2015-06-04T11:04:38.0000000Z
+    Not after (UTC): 2035-06-04T11:04:38.0000000Z
+    Version: 3
+    Signature algorithm: sha256RSA (1.2.840.113549.1.1.11)
+    Public key algorithm: RSA (1.2.840.113549.1.1.1)
+    Public key size: 4096 bits
+    Friendly name: ISRG Root X1
+    Has private key: False
+    Archived: False
+    Raw length: 1391 bytes
+  Bouncy Castle/X509 Metadata
+    Bouncy Castle issuer: C=US,O=Internet Security Research Group,CN=ISRG Root X1
+    Bouncy Castle subject: C=US,O=Internet Security Research Group,CN=ISRG Root X1
+    Bouncy Castle serial: 0x8210CFB0D240E3594463E0BB63828B00
+    Bouncy Castle not before: 2015-06-04T11:04:38.0000000Z
+    Bouncy Castle not after: 2035-06-04T11:04:38.0000000Z
+    Bouncy Castle signature algorithm: SHA-256withRSA
+    Bouncy Castle signature OID: 1.2.840.113549.1.1.11
+    Bouncy Castle public key: RsaKeyParameters
+  Subject alternative name extensions
+    (none)
+  Key usages
+    CrlSign, KeyCertSign
+  Enhanced key usages
+    (not present)
+  Extensions
+    OID: 2.5.29.15
+      Name: Key Usage
+      Critical: True
+      DER length: 4 bytes
+      DER hex: 03020106
+    OID: 2.5.29.19
+      Name: Basic Constraints
+      Critical: True
+      DER length: 5 bytes
+      DER hex: 30030101FF
+    OID: 2.5.29.14
+      Name: Subject Key Identifier
+      Critical: False
+      DER length: 22 bytes
+      DER hex: 041479B459E67BB6E5E40173800888C81A58F6E99B6E
+  DER certificate (Base64)
+    MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAwTzELMAkGA1UE
+    BhMCVVMxKTAnBgNVBAoTIEludGVybmV0IFNlY3VyaXR5IFJlc2VhcmNoIEdyb3VwMRUwEwYDVQQD
+    EwxJU1JHIFJvb3QgWDEwHhcNMTUwNjA0MTEwNDM4WhcNMzUwNjA0MTEwNDM4WjBPMQswCQYDVQQG
+    EwJVUzEpMCcGA1UEChMgSW50ZXJuZXQgU2VjdXJpdHkgUmVzZWFyY2ggR3JvdXAxFTATBgNVBAMT
+    DElTUkcgUm9vdCBYMTCCAiIwDQYJKoZIhvcNAQEBBQADggIPADCCAgoCggIBAK3oJHP0FDfzm54r
+    Vygch77ct984kIxuPOZXoHj3dcKi/vVqbvYATyjb3miGbESTtrFj/RQSa78f0uoxmyF+0TM8ukj1
+    3Xnfs7j/EvEhmkvBioZxaUpmZmyPfjxwv60pIgbz5MDmgK7iS4+3mX6UA5/TR5d8mUgjU+g4rk8K
+    b4Mu0UlXjIB0ttov0DiNewNwIRt18jA8+o+u3dpjq+sWT8KOEUt+zwvo/7V3LvSye0rgTBIlDHCN
+    Aymg4VMk7BPZ7hm/ELNKjD+Jo2FR3qyHB5T0Y3HsLuJvW5iB4YlcNHlsdu87kGJ55tukmi8mxdAQ
+    4Q7e2RCOFvu396j3x+UCB5iPNgiV5+I3lg02dZ77DnKxHZu8A/lJBdiB3QW0KtZB6awBdpUKD9jf
+    1b0SHzUvKBds0pjBqAlkd25HN7rOrFleaJ1/ctaJxQZBKT5ZPt0m9STJEadao0xAH0ahmbWnOlFu
+    hjuefXKnEgV4We0+UXgVCwOPjdAvBbI+e0ocS3MFEvzG6uBQE3xDk3SzynTnjh8BCNAw1FtxNrQH
+    usEwMFxIt4I7mKZ9YIqioymCzLq9gwQbooMDQaHWBfEbwrbwqHyGO0aoSCqI3Haadr8faqU9GY/r
+    OPNk3sgrDQoo//fb4hVC1CLQJ13hef4Y53CIrU7m2Ys6xt0nUW7/vGT1M0NPAgMBAAGjQjBAMA4G
+    A1UdDwEB/wQEAwIBBjAPBgNVHRMBAf8EBTADAQH/MB0GA1UdDgQWBBR5tFnme7bl5AFzgAiIyBpY
+    9umbbjANBgkqhkiG9w0BAQsFAAOCAgEAVR9YqbyyqFDQDLHYGmkgJykIrGF1XIpu+ILlaS/V9lZL
+    ubhzEFnTIZd+50xx+7LSYK05qAvqFyFWhfFQDlnrzuBZ6brJFe+GnY+EgPbk6ZGQ3BebYhtF8GaV
+    0nxvwuo77x/Py9auJ/GpsMiu/X1+mvoiBOv/2X/qkSsisRcOj/KKNFtY2PwByVS5uCbMiogziUwt
+    hDyC3+6WVwW6LLv3xLfHTjuCvjHIInNzktHCgKQ5ORAzI4JMPJ+GslWYHb4phowim57iaztXOoJw
+    TdwJx4nLCgdNbOhdjsnvzqvHu7UrTkXWStAmzOVyyghqpZXjFaH3pO3JLF+l+/+sKAIuvtd7u+Nx
+    e5AW0wdeRlN8NwdCjNPElpzVmbUq4JUagEiuTDkHzsxHpFKVK7q4+63SM1N95R1NbdWhscdCb+ZA
+    JzVcoyi3B43njTOQ5yOf+1CceWxG1bQVs5ZufpsMljq4Ui0/1lvh+wjChP4kqKOJ2qxq4RgqsahD
+    YVvTH9w7jXbyLeiNdd8XM2w9U/t7y0Ff/9yi0GE44Za4rF2LN9d11TPAmRGunUHBcnWEvgJBQl9n
+    JEiU0Zsnvgc/ubhPgXRR4Xq37Z0j4r7g1SgEEzwxA57demyPxgcYxn/eR44/KJ4EBs+lVDR3veyJ
+    m+kXQ99b21/+jh5Xos1AnX5iItreGCc=
