@@ -15,3 +15,4 @@ C:\Users\jmwdc\projects\csharp\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.
 C:\Users\jmwdc\projects\csharp\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
 C:\Users\jmwdc\projects\csharp\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
 C:\Users\jmwdc\projects\csharp\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+C:\Users\jmwdc\projects\csharp\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.sourcelink.json
